@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Environment variables
+*.env
+
+# Dependencies / builds
+*.egg-info/
+dist/
+build/
+
+# Editor / OS
+.vscode/
+.DS_Store
